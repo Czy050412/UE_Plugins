@@ -1,0 +1,40 @@
+# ============================================================
+# Unreal Engine build intermediates
+# (Binaries/ IS tracked on purpose — prebuilt DLLs are shipped
+#  so blueprint-only projects can use the plugin without VS)
+# ============================================================
+Intermediate/
+Saved/
+DerivedDataCache/
+Build/
+Binaries/*.pdb
+Binaries/*.lib
+Binaries/*.exp
+Binaries/*.target
+Binaries/*.uprojectdirs
+
+# ============================================================
+# IDE / solution files
+# ============================================================
+.vs/
+.vscode/
+.idea/
+*.sln
+*.suo
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.opendb
+*.VC.VC.opendb
+
+# ============================================================
+# OS junk
+# ============================================================
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# ============================================================
+# Logs
+# ============================================================
+*.log

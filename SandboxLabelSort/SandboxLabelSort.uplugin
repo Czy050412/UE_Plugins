@@ -1,0 +1,29 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0.0",
+	"EngineVersion": "5.6.0",
+	"FriendlyName": "Sandbox Label Sort",
+	"Description": "Electronic sandbox label depth-sorting system. Sorts Screen Space UMG labels by camera distance (near = foreground, far = background) with incremental ZOrder updates and tick throttling for minimal performance cost.",
+	"Category": "UI",
+	"CreatedBy": "Czy050412",
+	"CreatedByURL": "https://github.com/Czy050412",
+	"DocsURL": "https://github.com/Czy050412/UE_Plugins/tree/main/SandboxLabelSort",
+	"MarketplaceURL": "",
+	"SupportURL": "https://github.com/Czy050412/UE_Plugins/issues",
+	"CanContainContent": false,
+	"IsBetaVersion": false,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "SandboxLabelSort",
+			"Type": "Runtime",
+			"LoadingPhase": "Default",
+			"PlatformAllowList": [
+				"Win64",
+				"Mac",
+				"Linux"
+			]
+		}
+	]
+}

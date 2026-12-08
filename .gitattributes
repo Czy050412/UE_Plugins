@@ -1,0 +1,18 @@
+* text=auto
+
+# Source
+*.h     text
+*.hpp   text
+*.cpp   text
+*.cs    text
+*.uplugin text
+*.ini   text
+*.md    text
+
+# Binary assets / build outputs
+*.dll     binary
+*.modules binary
+*.uasset  binary
+*.umap    binary
+*.png     binary
+*.jpg     binary
