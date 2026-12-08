@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>PluginRebuilder</AssemblyName>
+    <RootNamespace>PluginRebuilder</RootNamespace>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <Deterministic>true</Deterministic>
+    <DebugType>none</DebugType>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+    <Product>UE Plugin Rebuilder</Product>
+    <AssemblyTitle>UE Plugin Rebuilder</AssemblyTitle>
+    <Company>Czy050412</Company>
+    <Version>1.0.0</Version>
+    <FileVersion>1.0.0.0</FileVersion>
+    <Copyright>Copyright 2026 Czy050412. Licensed under the Apache License, Version 2.0.</Copyright>
+  </PropertyGroup>
+
+</Project>

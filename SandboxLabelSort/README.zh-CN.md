@@ -144,7 +144,7 @@ LabelManager->SetManagedLabels(Actors, Labels);
 
 ## 协议
 
-Apache License 2.0，详见 [LICENSE](LICENSE) 与 [NOTICE](NOTICE)。
+Apache License 2.0，详见 [LICENSE](../LICENSE) 与 [NOTICE](../NOTICE)。
 
-速查卡（极简版接线说明）：[overview.md](SandboxLabelSort/overview.md)
+速查卡（极简版接线说明）：[overview.md](overview.md)
 English docs: [README.md](README.md)
